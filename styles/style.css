@@ -1,8 +1,46 @@
 :root{
     --cor-fundo:#e2e6e9;
-    --cor-forms:#bbbec3;
+    --cor-fundo-2: #91baf0;
+    --cor-forms: #bbbec3;
+    --cor-texto: #le3b69;
+}
+
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 body{
     background-color: var(--cor-fundo);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3%;
+}
+
+main{
+    padding: 3%;
+    gap: 1%;
+
+    border-radius: 10%;
+    box-shadow: 10px 10px 15px rgb(0, 0, 0, 0.3);
+    background-color: var(--cor-fundo-2);
+}
+
+#form-login{
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+
+}
+
+#form-login input{
+    border-radius: 2%;
+    padding: 5px;
+    border: solid var(--cor-texto)
+}
+
+#form-button{
+    border: solid var(--cor-texto)
 }
