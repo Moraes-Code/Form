@@ -1,0 +1,8 @@
+:root{
+    --cor-fundo:#e2e6e9;
+    --cor-forms:#bbbec3;
+}
+
+body{
+    background-color: var(--cor-fundo);
+}
